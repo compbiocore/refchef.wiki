@@ -6,3 +6,5 @@ Loose ends with testing RefChef:
 4. Try all of the above with just using appendding a reference
 
 General note: these are the things the tests should look at.
+
+Make notes about these steps in Notion or GitBook and make sure everyone can see it. 
